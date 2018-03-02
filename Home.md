@@ -28,3 +28,13 @@ Welcome to the CST-438_final wiki!
 
 # Motivation:
 * To allow users to easily find book reviews and book stores in the given area.
+
+# Approach and Technologies:
+### Approach:
+* The first thing that we need to do is build a frame work for the application.
+* we need to add functionality to the application so that the user can navigate through it.
+* use an api in order to review searched books.
+### Technologies:
+* Android
+* Amazon API's
+* Trip Adviser.
