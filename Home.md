@@ -49,5 +49,5 @@ Room will allow us to store information onto the mobile devise in order to safe 
 * If we cant get any of the API's to work than the app is basically useless.
 * one risk is if we don't finish on-time.
 * another risk is if the app does not work as its suppose to.
-* If a team member short.
+* If we are a team member short.
 * If the project is too big.
