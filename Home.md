@@ -34,7 +34,13 @@ Welcome to the CST-438_final wiki!
 * The first thing that we need to do is build a frame work for the application.
 * we need to add functionality to the application so that the user can navigate through it.
 * use an api in order to review searched books.
+* Another API will be used in order to find locations
 ### Technologies:
-* Android
+* Android Programming
+The bulk of the work will be written in android programming in order to create a mobile application.
 * Amazon API's
-* Tripadvisor API.
+Amazon's API will allow for users to see searched books 
+* Trip Adviser.
+Trip Adviser will give locations in which the user can see 
+* Room
+Room will allow us to store information onto the mobile devise in order to safe a list of books that the user is interested in reading.
