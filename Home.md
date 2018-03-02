@@ -3,22 +3,22 @@ Welcome to the CST-438_final wiki!
 # Name: LookBook.
 
 # Team members:
-### Eduardo Villasenor
+### Eduardo Villasenor/ Testing manager
 * email:evillasenor@csumb.edu 
 * github username: https://github.com/EdwardVillasenor1992
 * slack username: @Edward
 
-### Erhan Mikael Sanlioglu
+### Erhan Mikael Sanlioglu/ System Engineer
 * Email: Esanlioglu@csumb.edu
 * Github: https://github.com/Sanlioglu
 * Slack: @erhan
 
-### Carlos Garcia 
+### Carlos Garcia/ Project Manager
 * email:cargarcia@csumb.edu 
 * github username: garc2586
 * slack username: garc2586
 
-### Brieg Oudea
+### Brieg Oudea/ Software architect
 * email:boudeacoumar@csumb.edu
 * github: https://github.com/OudeaBrieg
 * Slack: @Brieg Oudea
