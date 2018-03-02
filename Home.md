@@ -54,3 +54,9 @@ Room will allow us to store information onto the mobile devise in order to safe 
 
 # Milestone 1:
 * build a framework to give a feel for the app. This would allow us to add or take away things that the project requires. This would also give the us the opportunity to design the app the way we'd like. 
+
+# Milestone 2:
+* Getting the API's to work properly in order to display the searched book would be the biggest milestone. If we can manage that the bulk of the app will be completed. Because the API's are the most important the app would be useless without it.
+
+# Milestone 3:
+* The finishing touches would be that the app will be easy to navigate and work properly so that the design can help the user to use the application. without any trouble.
