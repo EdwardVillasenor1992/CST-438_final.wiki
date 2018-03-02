@@ -17,3 +17,8 @@ Welcome to the CST-438_final wiki!
 * email:cargarcia@csumb.edu 
 * github username: garc2586
 * slack username: garc2586
+
+### Brieg Oudea
+* email:boudeacoumar@csumb.edu
+* github: https://github.com/OudeaBrieg
+* Slack: @Brieg Oudea
