@@ -37,4 +37,4 @@ Welcome to the CST-438_final wiki!
 ### Technologies:
 * Android
 * Amazon API's
-* Trip Adviser.
+* Tripadvisor API.
