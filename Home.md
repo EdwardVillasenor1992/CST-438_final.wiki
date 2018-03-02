@@ -51,3 +51,6 @@ Room will allow us to store information onto the mobile devise in order to safe 
 * another risk is if the app does not work as its suppose to.
 * If we are a team member short.
 * If the project is too big.
+
+# Milestone 1:
+* build a framework to give a feel for the app. This would allow us to add or take away things that the project requires. This would also give the us the opportunity to design the app the way we'd like. 
