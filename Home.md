@@ -1,6 +1,10 @@
 Welcome to the CST-438_final wiki!
 
-Name: LookBook.
+# Name: LookBook.
 
-Team members:
+# Team members:
 Eduardo Villasenor
+### Erhan Mikael Sanlioglu
+* Email: Esanlioglu@csumb.edu
+* Github: https://github.com/Sanlioglu
+* Slack: erhans
