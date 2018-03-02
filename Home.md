@@ -9,7 +9,7 @@ Eduardo Villasenor
 * Github: https://github.com/Sanlioglu
 * Slack: @erhans
 
-###Carlos Garcia 
+### Carlos Garcia 
 * email:cargarcia@csumb.edu 
 * github username: garc2586
 * slack username: garc2586
