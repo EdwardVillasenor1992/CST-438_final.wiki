@@ -5,7 +5,7 @@ Welcome to the CST-438_final wiki!
 # Team members:
 ### Eduardo Villasenor
 * email:evillasenor@csumb.edu 
-* github username: EdwardVillasenor1992
+* github username: https://github.com/EdwardVillasenor1992
 * slack username: @Edward
 
 ### Erhan Mikael Sanlioglu
