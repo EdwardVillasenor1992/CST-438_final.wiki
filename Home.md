@@ -7,4 +7,4 @@ Eduardo Villasenor
 ### Erhan Mikael Sanlioglu
 * Email: Esanlioglu@csumb.edu
 * Github: https://github.com/Sanlioglu
-* Slack: erhans
+* Slack: @erhans
