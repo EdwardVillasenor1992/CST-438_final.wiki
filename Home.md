@@ -22,3 +22,6 @@ Welcome to the CST-438_final wiki!
 * email:boudeacoumar@csumb.edu
 * github: https://github.com/OudeaBrieg
 * Slack: @Brieg Oudea
+
+#Deliverables:
+* Look book is mobile application that can give reviews on searched books and filter items based on certain categories. It will allow users to login to an account and save books to a must read list. Furthermore, the user will be able to use a location to be able to find book stores in the area.
