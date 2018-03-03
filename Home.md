@@ -97,6 +97,41 @@ Room will allow us to store information on the mobile device in order to save a 
 * I should be able to see how many reviews there is for that book
 * I should be able to see the most recent reviews 
 
+### User Story #6) As a user, I should be able to have a link for the book that I looked up that takes me to the Amazon bookstore so that we can have the option to buy that book
+* Link should be the book title 
+* Link should redirect to amazon book store
+* Links that have been clicked should be different color to indicate this.
+* Links should be able to be copied to the clipboard
+* Links should redirect user to the correct Amazon listing 
+ 
+### User Story #7) As a user, I should be able to have a link to stores in my area that have the book I am looking for so that I have options to buy the book.
+* The stores should only show up if they are in close proximity to the user
+* Clicking on the store should take user to the stores webpage with the book loaded up
+* There should be a distance of how far away the stores are
+* The stores should be ordered from closest to furthest distance.
+* Each store should show up once even if there are multiple copies of the same book
+
+### User Story #8) As a user, I should be able to see the price of the book
+* The price should show up next to the book listing
+* The price should be in US dollars
+* The price should come from the Amazon website
+* The price should be the correct price for the book
+* The price will be shown next to the book
+
+### User Story #9) As a user, I should be able to see a picture of the book
+* The cover from the Amazon listing should. E displayed when searching for a book. 
+* Clicking on the picture of the book should enlarge the picture to make it easier for the user to see
+* The picture should be the one matching the book
+* If no picture is available for the book or the app was unable to retrieve a picture there should be a default picture
+* The picture should not. We excessively large to take up a large portion of the app area.
+
+### User Story #10) As a user, I should be able to see a description of the book
+*  A description should be available for the user
+* The description should not be too long so it doesn't take up too much space
+* The description will be taken from Amazon
+* The description will be visible once the user click on the description button next to the book listing
+* The description should match the book
+
 # Mocks:
 * The following link is a platform to visualize prototypes of applications. Some features are not present but navigation through the app is possible.
 * https://share.proto.io/L6JUR4/
