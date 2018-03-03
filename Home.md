@@ -97,5 +97,6 @@ Room will allow us to store information on the mobile device in order to save a 
 * I should be able to see how many reviews there is for that book
 * I should be able to see the most recent reviews 
 
-### Mocks:
+# Mocks:
+* The following link is a platform to visualize prototypes of applications. Some features are not present but navigation through the app is possible.
 * https://share.proto.io/L6JUR4/
