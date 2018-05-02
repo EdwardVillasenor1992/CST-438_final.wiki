@@ -38,10 +38,10 @@ Welcome to the CST-438_final wiki!
 ### Technologies:
 * Android Programming
 The bulk of the work will be written in android programming in order to create a mobile application.
-* Amazon API's
-Amazon's API will allow for users to see searched books 
-* TripAdvisor.
-TripAdvisor will give locations in which the user can see 
+* Google books API
+Google books API will allow for users to see searched books 
+* Google maps API.
+Google maps API will give locations in which the user can see 
 * Room
 Room will allow us to store information on the mobile device in order to save a list of books that the user is interested in reading.
 
@@ -119,7 +119,7 @@ Room will allow us to store information on the mobile device in order to save a 
 * The price will be shown next to the book
 
 ### User Story #9) As a user, I should be able to see a picture of the book.
-* The cover from the Amazon listing should. E displayed when searching for a book. 
+* The cover from the Google books API listing should. E displayed when searching for a book. 
 * Clicking on the picture of the book should enlarge the picture to make it easier for the user to see
 * The picture should be the one matching the book
 * If no picture is available for the book or the app was unable to retrieve a picture there should be a default picture
@@ -128,7 +128,7 @@ Room will allow us to store information on the mobile device in order to save a 
 ### User Story #10) As a user, I should be able to see a description of the book.
 *  A description should be available for the user
 * The description should not be too long so it doesn't take up too much space
-* The description will be taken from Amazon
+* The description will be taken from Goodreads API
 * The description will be visible once the user click on the description button next to the book listing
 * The description should match the book
 
